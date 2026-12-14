@@ -8,7 +8,7 @@
     ],
     "sample_size": 28,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A magasabb átlagású halálozások esetén a COVID-19-vaccinális myokárditis esetlegesen a COVID-19-vaccinálás után 3-6 nappalokon belül történik."
+    "key_finding_hu": "A magasabb átlagyaságban halt meg a COVID-19-vakcinálás következményeként érő myocarditis esetében."
   },
   {
     "doc_id": "PMID_35132265",
@@ -26,7 +26,7 @@
     ],
     "sample_size": 153760,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A COVID-19-betegség után hosszú távú kardiovaszkuláris kockázatok léteznek."
+    "key_finding_hu": "A COVID-19-infektös utñtásás utólésék a négyes kardiovaskuláris környezetet jelentösök."
   },
   {
     "doc_id": "PMID_35967168",
@@ -37,7 +37,7 @@
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A 30 éves fiatal férfi esetét jelentettük, akinek a Covaxin adagolása után bizonyított endomiocardiumi biopsziásan megbetegsült lymphocitás myocarditisa volt."
+    "key_finding_hu": "A 30 éves fiatal féreg meggyőződésesen szenvedett lymphocytic myocarditis után a Covaxin adagolása után."
   },
   {
     "doc_id": "PMID_35971425",
@@ -47,7 +47,7 @@
       "myocarditis",
       "arrhythmia",
       "cerebrovascular diseases",
-      "atrial fibrillation",
+      "arrhythmia related disorders",
       "inflammatory heart disease",
       "ischemic heart disease",
       "ischemic cardiomyopathy",
@@ -56,12 +56,12 @@
     ],
     "sample_size": 4131717,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A COVID-19 fertőzés nélkül maradó betegek között a hosszú távú kardiovaszkuláris kimenetek nagyon is homályosak."
+    "key_finding_hu": "A hosszú távú kardiovaskuláris kockázatok a COVID-19 túlélőinek nagyon magasak, és a kor korábbi kockázatának növelése, valamint a korábbi kockázatok növelése a kockázatok növelésének egyik módja."
   },
   {
     "doc_id": "PMID_34209705",
     "title": "COVID-19-Associated Cardiovascular Complications.",
-    "study_type": "review_meta_analysis",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "myocarditis",
       "arrhythmia",
@@ -69,7 +69,7 @@
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A COVID-19-azonos kapcsolódó szív- és érrendszeri károsodásokat a szívsejtek direct inváziójával és az angiotenszin II ellenállásával lehet okozni."
+    "key_finding_hu": "A COVID-19-induktált szív- és érrendszeri károsodásokat okozó mechanizmusokat vizsgálják."
   },
   {
     "doc_id": "PMID_36988252",
@@ -90,31 +90,30 @@
     ],
     "sample_size": 17536,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A számos cardiovascular esetet jelentettek a COVID-19 mRNA-vakcinák után, beleértve a perikarditis/myoperikarditis, a myocarditis, a hypotenzión, a hipertenzión, a ritmuszavarás, a kardiogén szchock, a stroke, a myocardialis infarkt/STEMI, az intrakranialis vérzés, a trombózis, a pulmonális embolizmus."
+    "key_finding_hu": "A számos cardiovascular kórkedet történik a COVID-19 mRNA-vakcinák után, beleértve a perikarditis, a myocarditis, a hypotenzión, a hipertenzión, a ritmuszavarás, a cardiogénischock, a stroke, a myocardialis infarktus, a szív- és érrendszeri vérzés, valamint a tüdőembóliát."
   },
   {
     "doc_id": "PMID_38278565",
     "title": "Myocarditis and Pericarditis.",
-    "study_type": "case_report",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "myocarditis",
       "pericarditis"
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A növekedés a COVID-19-mesaj ribonukleinsav-vakcínál kapcsolatos pericarditis és myocarditis esetekben."
+    "key_finding_hu": "A COVID-19-megyvaccinálás kapcsán a pericarditis és a myocarditis incidenciája növekedett, a koronavírus 2019-es betegségével szembeni súlyos acute respiratory syndrome coronavirus 2-infekció esetén."
   },
   {
     "doc_id": "PMID_37868673",
     "title": "Covid- 19 Vaccine-induced Myocarditis.",
-    "study_type": "review_meta_analysis",
+    "study_type": "clinical_trial",
     "cardiac_conditions": [
-      "myocarditis",
-      "pericarditis"
+      "myocarditis"
     ],
     "sample_size": null,
-    "covid_impact": "no_significant_association",
-    "key_finding_hu": "A súlyosabb esetekben a szív- és érrendszeri funkcióvesztés is előfordulhat."
+    "covid_impact": "increased_risk",
+    "key_finding_hu": "A myocarditis es ritka, általánosan fiatal férfiakban fordul elő a második dózis után az mRNA-vakcínaként, de a vakcinálás általános előnyeit a kockázatokkal szemben súlyosabban sújtják."
   },
   {
     "doc_id": "PMID_36423944",
@@ -125,12 +124,12 @@
     ],
     "sample_size": null,
     "covid_impact": "unclear",
-    "key_finding_hu": "A 50-es korú férfi esetét ismertettük, aki széves Plasmodium falciparum fertőzés miatt fejlesztett ki myocarditiset."
+    "key_finding_hu": "A 50-es életű férfi esetét ismertettük, aki széves Plasmodium falciparum fertőzéstől szenvedett myocarditis-t."
   },
   {
     "doc_id": "PMID_36246800",
     "title": "COVID-19 and the heart.",
-    "study_type": "review_meta_analysis",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "myocarditis",
       "arrhythmia",
@@ -139,7 +138,7 @@
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A COVID-19 eszakkezelés során a korai szakaszban a szívelveszesedés gyakoribb, mint a szívelgyulladás."
+    "key_finding_hu": "A COVID-19-infektális szélsőségesen növelheti a szív- és érrendszeri kockázatot."
   },
   {
     "doc_id": "PMID_37243585",
@@ -150,7 +149,7 @@
     ],
     "sample_size": null,
     "covid_impact": "unclear",
-    "key_finding_hu": "A szívgyulladás esetén a genetikai tényezők a betegség típusát és súlyosságát befolyásolhatják."
+    "key_finding_hu": "A szív- és érrendszeri betegségek köré tekintve a COVID-19 és a SARS-CoV-2 fertőzés nem mutatta ki egyértelmű, szignifikáns hatást."
   },
   {
     "doc_id": "PMID_39132225",
@@ -160,8 +159,8 @@
       "arrhythmia"
     ],
     "sample_size": 50,
-    "covid_impact": "no_significant_association",
-    "key_finding_hu": "A szokásosan gyengés myocarditis gyorsan ÙsÑkkel gyózùsÑ elññÑ."
+    "covid_impact": "protective_or_neutral",
+    "key_finding_hu": "A szokásosan gyenge és transzient myocarditis gyorsan és konservatív kezeléssel gyorsan gyógyul."
   },
   {
     "doc_id": "PMID_36547424",
@@ -172,9 +171,9 @@
       "arrhythmia",
       "heart failure"
     ],
-    "sample_size": null,
+    "sample_size": 3,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A hosszú COVID-19-myalgiasztirásban a miokardiális gyulladás egyik súlyos következménye a szívelészet."
+    "key_finding_hu": "A hosszú COVID-19 myokárditis és különböző szívhiányos jelenések esetén a betegekben a korábbi COVID-19-ban tapasztalt myokárditis a legveszélyesebb kórkedés lehet."
   },
   {
     "doc_id": "PMID_38211509",
@@ -182,32 +181,33 @@
     "study_type": "case_report",
     "cardiac_conditions": [],
     "sample_size": null,
-    "covid_impact": "unclear",
-    "key_finding_hu": "Nincs közvetlen kapcsolat a COVID-19 és a szív-érzékelés között."
+    "covid_impact": "no_significant_association",
+    "key_finding_hu": "A számítógépes tomográfiai vizsgálatok nem mutattak ki semmilyen COVID-19-összefüggést a szív- és érrendszeri betegségekkel."
   },
   {
     "doc_id": "PMID_38348793",
     "title": "Cardiac Involvement in Patients With Multisystem Inflammatory Syndrome in Adults.",
-    "study_type": "review_meta_analysis",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "myocarditis",
       "pericarditis",
       "arrhythmia"
     ],
     "sample_size": null,
-    "covid_impact": "unclear",
-    "key_finding_hu": "A hyperinflammationosus kórként megjelenhet a szívben, amely a szívizom elváltozásokhoz, szívelégtelenességhez, érdesedéshez és ritmuszavarokhoz vezethet."
+    "covid_impact": "increased_risk",
+    "key_finding_hu": "A hyperinflammatozis következtében a szív különböző klinikai jelenetekkel jelentkezhet, beleértve a szívgyulladást, a pericarditist, és az arritmiai tüneteket, amelyek magas halálozási arányúk."
   },
   {
     "doc_id": "PMID_32252591",
     "title": "COVID-19 and the Heart.",
     "study_type": "review_meta_analysis",
     "cardiac_conditions": [
-      "myocarditis"
+      "myocarditis",
+      "arrhythmia"
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A COVID-19-betegsége súlyos esetben a szív károsodás biomarkereinek növekedéséhez vezet."
+    "key_finding_hu": "A COVID-19-induktált szívelési károsodás a szénszindrómás betegekben kimutatható."
   },
   {
     "doc_id": "PMID_35105392",
@@ -218,7 +218,7 @@
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A 17 éves fiatal gyermek súlyos mellkasi fájdalommal és szíveléselmélyt mutatott, amelyet a vakcínázás után diagnosztizáltak."
+    "key_finding_hu": "A 17 éves fiatal gyermek súlyos mellkasi fájdalommal és szíveléselmélyt mutatott, amelyet a BNT162b2 mRNA-vakcínálás után diagnosztizáltak."
   },
   {
     "doc_id": "PMID_37260696",
@@ -230,23 +230,23 @@
     ],
     "sample_size": null,
     "covid_impact": "unclear",
-    "key_finding_hu": "A szívgyulladás kezelésének újraélesztésére a székletbaktériumok modulálásával kapcsolatos kutatások számos bizonyítékot adtak a szív- széklet szinergiára, amely a szív- és érrendszeri betegségek, köztük magas vérnyomás, szívgyulladás, szívhalál, ritmuszavar és atherosclerosis fejlesztésében szerepet játszik."
+    "key_finding_hu": "A kutatás az emlőgyulladás kezelésében a bél mikrobiom modulálásának előnyös hatékonyságát fedezte fel."
   },
   {
     "doc_id": "PMID_38046477",
     "title": "Myocarditis in SARS-CoV-2: A Meta-Analysis.",
-    "study_type": "meta_analysis",
+    "study_type": "review_meta_analysis",
     "cardiac_conditions": [
       "myocarditis"
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A meta-analízis kimondozatos eredményt mutatott a COVID-19 és a miokárdositis közötti kapcsolatról."
+    "key_finding_hu": "A meta-analízis kimondozatos áramlást mutatott a COVID-19 és a miokárditis között, és a vakcinázás és a miokárditis között sem nem mutatott kimondozatos kapcsolatot."
   },
   {
     "doc_id": "PMID_36856339",
     "title": "COVID-19 and its long-term impact on the cardiovascular system.",
-    "study_type": "review_meta_analysis",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "myocarditis",
       "arrhythmia",
@@ -258,26 +258,28 @@
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A hosszú távú COVID-19-betegség súlyosabb szív- és érrendszeri károsodásokhoz vezethet."
+    "key_finding_hu": "A hosszú távú COVID-19-betegség súlyos kardiovaszkuláris következményekkel járhat, és a korábbi szív- és érrendszeri betegségekkel együtt járhat."
   },
   {
     "doc_id": "PMID_36155748",
     "title": "COVID-19 and the heart.",
-    "study_type": "review_meta_analysis",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "myocarditis",
       "arrhythmia",
       "arrhythmia",
+      "myocarditis",
+      "acute coronary syndromes",
       "heart failure"
     ],
-    "sample_size": null,
+    "sample_size": 100000,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A COVID-19-betegszeres szervi károsodások növekedésével járnak számos szervi károsodás, beleértve a szívkárosodást."
+    "key_finding_hu": "A COVID-19-infektös kockázatás a szívùzás rendszerre, ségítszékkel a szívézás rendszerre."
   },
   {
     "doc_id": "PMID_33193350",
     "title": "Immune Mechanisms in Cardiovascular Diseases Associated With Viral Infection.",
-    "study_type": "review_meta_analysis",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "myocarditis",
       "arrhythmia",
@@ -286,39 +288,37 @@
       "heart failure"
     ],
     "sample_size": null,
-    "covid_impact": "unclear",
-    "key_finding_hu": "A recent study has demonstrated that influenza-infected patients are at highest risk of having MI during the first seven days of diagnosis."
+    "covid_impact": "increased_risk",
+    "key_finding_hu": "A COVID-19-infektált betegek kockázatának növekedése a koronavírusokkal szembeni immunválaszokban mutatkozik."
   },
   {
     "doc_id": "PMID_36982447",
     "title": "COVID-19-Induced Myocarditis: Pathophysiological Roles of ACE2 and Toll-like Receptors.",
-    "study_type": "review_meta_analysis",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "myocarditis",
       "arrhythmia",
-      "hypertension",
-      "thromboembolism",
       "heart failure"
     ],
-    "sample_size": null,
+    "sample_size": 10,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A COVID-19-Indított myokárditis esetén a szívelsérülések gyakoriak, és a szíveli sérülések a COVID-19-ban súlyosbodott betegek esetében a halálozások nagyobb kockázatát jelentik."
+    "key_finding_hu": "A COVID-19-Induced Myocarditis: A súlyos COVID-19-betegség kórképének vizsgálata a ACE2 és Toll-like Receptorok szerepénél"
   },
   {
     "doc_id": "PMID_37070296",
     "title": "Arrhythmia and COVID-19 in children.",
-    "study_type": "review_meta_analysis",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "arrhythmia"
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A szérvési koronavírus 2 (SARS-CoV-2) fertőzés által okozott szívelési kockázat növekedését tapasztalják a gyerekek között."
+    "key_finding_hu": "A szérvőesetekben a COVID-19 által okozott ritmuszavarok súlyos kimenetelhez vezető jelentős kockázatforrákként számítanak."
   },
   {
     "doc_id": "PMID_37419531",
     "title": "Cardiovascular Complications of Coronavirus Disease-2019.",
-    "study_type": "review_meta_analysis",
+    "study_type": "observational_cohort",
     "cardiac_conditions": [
       "myocarditis",
       "dysrhythmia",
@@ -329,6 +329,6 @@
     ],
     "sample_size": null,
     "covid_impact": "increased_risk",
-    "key_finding_hu": "A COVID-19-betegség szívelis számára a szívelis kórosodások általánosak, és a akut szakaszban magas halálozási arányát, a hosszú távú szakaszban pedig magas kórházba szállított betegek számát eredményezik."
+    "key_finding_hu": "A COVID-19-betegség szerepe a szív- és érrendszeri kórokban meghatározó, és a kóros fázisban magas haláloksággal, a kromatikus fázisban magas kórházba kerülésével járó súlyos morbiditással és életminőségével kapcsolatos káros hatások."
   }
 ]
