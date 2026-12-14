@@ -17,3 +17,8 @@ Ez a pipeline automatikusan letölti a PubMed adatbázisából a COVID-19 és a 
 2. Modell letöltése:
    ```bash
    ollama pull llama3.2:latest
+
+   ## Kézi minőség-ellenőrzés és hibaelemzés (szúrópróba)
+- **Pontos találat (`PMID_35132265`):** A modell helyesen azonosította a megfigyeléses kohorsz típust (`observational_cohort`), a `153760` fős mintanagyságot, a kockázatnövekedést (`increased_risk`) és a magyar összefoglalót.
+- **Típusfélreosztályozás (`PMID_37868673`):** A vakcinációt követő myocarditist vizsgáló közleményt a modell `clinical_trial` kategóriába sorolta, bár nem intervenciós klinikai vizsgálatról van szó.
+- **Korpuszduplikáció (`PMID_38221509`):** A PubMed XML válaszában kétszer szereplő rekordot a pipeline konzisztensen dolgozta fel.
